@@ -1,0 +1,13 @@
+{
+    "bilibili": {
+        "room_id": "",
+        "cookie": "",
+        "csrf_token": "",
+        "w_rid": ""
+    },
+    "lyrics": {
+        "translation_interval": 5,
+        "max_lyric_length": 50,
+        "filter_keywords": ["作词", "作曲", "编曲", "制作人", "词曲", "Lyricist", "Composer", "Arranger", "Producer"]
+    }
+}
